@@ -15,11 +15,16 @@
     <h1>
         This is Josh
     </h1>
+    <audio autoplay loop hidden id="audio">
+        <source src="./audio.mp3" type="audio/mpeg">
+    </audio>
     <script>
         // When you click anywhere it changes the body background image
-        // to lockedin.png
+        // to lockedin.png and plays the audio.mp3 file in a loop
         document.addEventListener('click', () => {
             document.body.style.backgroundImage = "url('./lockedin.png')";
+            const audio = document.getElementById('audio');
+            audio.play();
         });
     </script>
 </body>
